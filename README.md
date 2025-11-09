@@ -54,53 +54,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 This project is open source and available under the MIT License.
 
-## 📤 Pushing to GitHub
-
-Follow these steps to push your project to GitHub:
-
-1. **Create a new GitHub repository**
-   - Go to [GitHub](https://github.com)
-   - Click the '+' button in the top right corner
-   - Select 'New repository'
-   - Name your repository `contact-form-assignment`
-   - Add a description (optional)
-   - Keep it as a public repository
-   - Don't initialize with README (we already have one)
-   - Click 'Create repository'
-
-2. **Initialize Git in your project (if not already done)**
-   ```bash
-   git init
-   ```
-
-3. **Add your files to Git**
-   ```bash
-   git add .
-   ```
-
-4. **Commit your changes**
-   ```bash
-   git commit -m "Initial commit: Contact form project with React and Vite"
-   ```
-
-5. **Add GitHub as remote repository**
-   ```bash
-   git remote add origin https://github.com/your-username/contact-form-assignment.git
-   ```
-
-6. **Push your code to GitHub**
-   ```bash
-   git branch -M main
-   git push -u origin main
-   ```
-
-7. **Verify Your Repository**
-   - Go to `https://github.com/your-username/contact-form-assignment`
-   - Ensure all files are uploaded correctly
-   - Check if the README is displayed properly
-
-Note: Replace `your-username` in the URLs with your actual GitHub username.
-
 ---
 
 ⭐ If you find this project useful, please consider giving it a star!
